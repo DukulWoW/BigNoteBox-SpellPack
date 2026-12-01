@@ -69,7 +69,7 @@ jobs:
         env:
           DISCORD_WEBHOOK: ${{ secrets.DISCORD_CHANGELOG_WEBHOOK }}
           ADDON_NAME: BigNoteBox Spelling Pack
-          ADDON_COLOR: 5a8fc8
+          ADDON_COLOR: 2e7d32
           ADDON_ICON: https://raw.githubusercontent.com/DukulWoW/BigNoteBox/main/.github/logo.png
           CURSEFORGE_URL: https://www.curseforge.com/wow/addons/bignotebox-spelling-pack
           WOWI_URL: ''
